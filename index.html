@@ -245,13 +245,6 @@
     .st.def::before { background: var(--violet); }
     .pipe-note { margin-top: 22px; font-size: 13px; color: var(--dim); font-family: var(--mono); }
 
-    /* team */
-    .team { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
-    .member { display: grid; grid-template-columns: 76px 1fr; gap: 18px; align-items: center; padding: 18px; }
-    .member img { width: 76px; height: 76px; border-radius: 14px; object-fit: cover; filter: grayscale(1) contrast(1.05); transition: filter .4s; }
-    .member:hover img { filter: none; }
-    .member h3 { font-size: 16px; }
-    .member p { margin-top: 4px; font-size: 13.5px; line-height: 1.45; }
 
     /* contact */
     .contact {
@@ -284,7 +277,7 @@
 
     /* ---------- responsive ---------- */
     @media (max-width: 1020px) {
-      .grid3, .team { grid-template-columns: repeat(2, 1fr); }
+      .grid3 { grid-template-columns: repeat(2, 1fr); }
       .net { grid-template-columns: 1fr; gap: 0; justify-items: center; }
       .net .card { width: 100%; }
       .hub { margin: 56px 0; }
@@ -305,7 +298,7 @@
       .stat-call { grid-template-columns: 1fr; gap: 10px; }
     }
     @media (max-width: 600px) {
-      .grid3, .team { grid-template-columns: 1fr; }
+      .grid3 { grid-template-columns: 1fr; }
       .answer { grid-template-columns: 1fr; }
       .tabs button { padding: 9px 13px; font-size: 12px; }
     }
@@ -327,7 +320,6 @@
           <li><a href="#tecnologie">Tecnologie</a></li>
           <li><a href="#modello">Modello</a></li>
           <li><a href="#progetti">Progetti</a></li>
-          <li><a href="#team">Team</a></li>
         </ul>
       </nav>
       <a class="btn sm" href="#contatti">Contatti</a>
@@ -350,7 +342,7 @@
         <div class="stats">
           <div><b>06</b><span>Tecnologie di frontiera</span></div>
           <div><b>06</b><span>Segmenti finanziari</span></div>
-          <div><b>09</b><span>Knowledge Partner</span></div>
+          <div><b>03</b><span>Fasi, dalla ricerca all’exit</span></div>
           <div><b>06</b><span>Progetti in pipeline</span></div>
         </div>
       </div>
@@ -557,36 +549,13 @@
       </div>
     </section>
 
-    <!-- 07 TEAM -->
-    <section class="sec" id="team" aria-labelledby="team-title">
-      <div class="wrap">
-        <div class="head rv">
-          <div>
-            <p class="label">07 — Team</p>
-            <h2 id="team-title">Knowledge Partners.</h2>
-            <p class="intro">Scienziati, professori ed esperti di fama internazionale in tecnologia, finanza e sostenibilità.</p>
-          </div>
-        </div>
-        <div class="team">
-          <article class="card member rv"><img src="assets/team/valentini.jpg" alt="Prof. Riccardo Valentini" width="76" height="76" loading="lazy"><div><h3>Prof. Riccardo Valentini</h3><p>Premio Nobel, membro dell’IPCC delle Nazioni Unite. Ricerca su AI, IoT e Big Data.</p></div></article>
-          <article class="card member rv"><img src="assets/team/perrini.jpg" alt="Prof. Francesco Perrini" width="76" height="76" loading="lazy"><div><h3>Prof. Francesco Perrini</h3><p>Direttore del Dipartimento di Economia &amp; Management, Università Bocconi.</p></div></article>
-          <article class="card member rv"><img src="assets/team/perrino.jpg" alt="Prof. Rafael Giorgio Perrino" width="76" height="76" loading="lazy"><div><h3>Prof. Rafael Giorgio Perrino</h3><p>Docente all’Università Bocconi. Finanza, strategia d’impresa, Business Development e M&amp;A.</p></div></article>
-          <article class="card member rv"><img src="assets/team/leone.jpg" alt="Ing. Stefano Leone" width="76" height="76" loading="lazy"><div><h3>Ing. Stefano Leone</h3><p>Già CTO del Deloitte Blockchain Lab. Blockchain, Web3 e Intelligenza Artificiale.</p></div></article>
-          <article class="card member rv"><img src="assets/team/melpignano.jpg" alt="Dario Melpignano" width="76" height="76" loading="lazy"><div><h3>Dario Melpignano</h3><p>CEO di Adara, cofondatore di Neosperience. Trent’anni di innovazione digitale e AI.</p></div></article>
-          <article class="card member rv"><img src="assets/team/strada.jpg" alt="Massimo Strada" width="76" height="76" loading="lazy"><div><h3>Massimo Strada</h3><p>Esperto di applicazioni di AI e di progetti tecnologici complessi. Politecnico di Milano.</p></div></article>
-          <article class="card member rv"><img src="assets/team/laudisa.jpg" alt="Dante Laudisa" width="76" height="76" loading="lazy"><div><h3>Dante Laudisa</h3><p>Presidente e co-fondatore di Paradigmix, Vicepresidente di Assintel. 35 anni nell’IT.</p></div></article>
-          <article class="card member rv"><img src="assets/team/desilvio.jpg" alt="Prof. Manlio De Silvio" width="76" height="76" loading="lazy"><div><h3>Prof. Manlio De Silvio</h3><p>Docente di Sustainability, SDA Bocconi. Coordinatore del Sustainability Lab.</p></div></article>
-          <article class="card member rv"><img src="assets/team/maggiani.jpg" alt="Prof. Andrea Maggiani" width="76" height="76" loading="lazy"><div><h3>Prof. Andrea Maggiani</h3><p>Docente di Sustainability, SDA Bocconi. Fondatore di Carbonsink.</p></div></article>
-        </div>
-      </div>
-    </section>
 
     <!-- CONTATTI -->
     <section class="sec" id="contatti" aria-labelledby="contact-title">
       <div class="wrap">
         <div class="contact rv">
           <div>
-            <p class="label">08 — Contatti</p>
+            <p class="label">07 — Contatti</p>
             <h2 id="contact-title">Costruiamo la finanza di domani. <em class="g">Insieme.</em></h2>
             <p class="intro">Ricercatori, esperti di settore e investitori: se il nostro modello ti interessa, scrivici.</p>
             <div class="ctas"><a class="btn primary" href="mailto:segreteria@dealset.it">Scrivici <span class="arr" aria-hidden="true">→</span></a></div>
