@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>rativium — Coming soon</title>
+  <meta name="description" content="rativium is building its new website. Stay tuned.">
+  <meta name="theme-color" content="#0b0c10">
+  <link rel="canonical" href="https://www.rativium.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.rativium.com/">
+  <meta property="og:title" content="rativium — Coming soon">
+  <meta property="og:description" content="We're building our page. Stay tuned.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <style>
+    :root {
+      --bg: #0b0c10;
+      --ink: #f3f1ec;
+      --muted: #9a9ca5;
+      --accent: #f0b35a;
+      --accent-2: #7c5cff;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { height: 100%; }
+    body {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+      position: relative;
+    }
+    .glow {
+      position: fixed;
+      inset: -10%;
+      pointer-events: none;
+      z-index: 0;
+      background:
+        radial-gradient(40vmax 40vmax at 25% 30%, rgba(124, 92, 255, 0.22), transparent 60%),
+        radial-gradient(38vmax 38vmax at 78% 72%, rgba(240, 179, 90, 0.16), transparent 60%);
+      animation: drift 18s ease-in-out infinite alternate;
+    }
+    @keyframes drift {
+      from { transform: translate3d(-2%, -1%, 0) scale(1); }
+      to   { transform: translate3d(2%, 1%, 0) scale(1.05); }
+    }
+    header, main, footer { position: relative; z-index: 1; width: 100%; }
+    header {
+      padding: 32px clamp(24px, 5vw, 56px);
+      display: flex;
+      justify-content: center;
+    }
+    .logo {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      font-weight: 600;
+      font-size: 18px;
+      letter-spacing: 0.32em;
+      text-transform: uppercase;
+      color: var(--ink);
+      text-decoration: none;
+    }
+    .mark {
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background: conic-gradient(from 210deg, var(--accent-2), var(--accent), var(--accent-2));
+    }
+    main {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 0 clamp(24px, 5vw, 56px) 8vh;
+    }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 8px 16px;
+      border: 1px solid rgba(243, 241, 236, 0.14);
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.04);
+      font-size: 13px;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 36px;
+    }
+    .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--accent);
+      animation: blink 1.8s ease-in-out infinite;
+    }
+    @keyframes blink {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.25; }
+    }
+    h1 {
+      font-size: clamp(40px, 7.5vw, 88px);
+      line-height: 1.04;
+      font-weight: 600;
+      letter-spacing: -0.035em;
+      max-width: 16ch;
+    }
+    h1 em {
+      font-style: normal;
+      background: linear-gradient(90deg, var(--accent-2), var(--accent));
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    p.lead {
+      margin-top: 28px;
+      font-size: clamp(17px, 2vw, 21px);
+      line-height: 1.55;
+      color: var(--muted);
+      max-width: 42ch;
+    }
+    footer {
+      padding: 28px clamp(24px, 5vw, 56px);
+      text-align: center;
+      font-size: 14px;
+      color: var(--muted);
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .glow, .dot { animation: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="glow" aria-hidden="true"></div>
+
+  <header>
+    <a class="logo" href="/" aria-label="rativium home"><span class="mark" aria-hidden="true"></span>rativium</a>
+  </header>
+
+  <main>
+    <div class="badge"><span class="dot" aria-hidden="true"></span>Coming soon</div>
+    <h1>We're building our page. <em>Stay tuned.</em></h1>
+    <p class="lead">Something new is taking shape. Our website is under construction and will be live very soon.</p>
+  </main>
+
+  <footer>&copy; <span id="year">2026</span> rativium</footer>
+
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
