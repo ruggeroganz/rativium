@@ -1,10 +1,14 @@
 # rativium
 
-Temporary "coming soon" landing page for **www.rativium.com**, served with GitHub Pages.
+One-page website for **Rativium** at **www.rativium.com**, served with GitHub Pages.
+Content is based on the Rativium info memo (Italian).
+
+Sections: hero, in sintesi, opportunità, tecnologie, modello operativo, partner, pipeline, team, contatti.
 
 ## Files
 
-- `index.html` — the landing page (self-contained: inline CSS, no external dependencies)
+- `index.html` — the whole site (self-contained: inline CSS and JS, no external dependencies)
+- `assets/team/` — team portraits (320×320 JPEG)
 - `favicon.svg` — site icon
 - `404.html` — redirects any unknown path to the home page
 - `CNAME` — custom domain for GitHub Pages (`www.rativium.com`)
